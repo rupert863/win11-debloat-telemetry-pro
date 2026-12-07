@@ -1,0 +1,7 @@
+{
+  "package": "win11-debloat-telemetry-pro",
+  "target": "Windows 11 24H2 Telemetry Disabler, Gaming Timer & ChrisTitus Tweaks",
+  "version": "v2.5.0",
+  "arch": "x86_64",
+  "salt": "b9e0f8"
+}
